@@ -1,0 +1,3 @@
+"" -solid.hmm1.hourglassStabilization 4 Material "Domain 1"
+"" solid.hmm1.hourglassStabilization 2 Material "Domain 1"
+"" -solid.PxX*test(solid.gradUxX)-solid.PxY*test(solid.gradUxY)-solid.PxZ*test(solid.gradUxZ)-solid.PyX*test(solid.gradUyX)-solid.PyY*test(solid.gradUyY)-solid.PyZ*test(solid.gradUyZ)-solid.PzX*test(solid.gradUzX)-solid.PzY*test(solid.gradUzY)-solid.PzZ*test(solid.gradUzZ) 2 Material "Domain 1"
